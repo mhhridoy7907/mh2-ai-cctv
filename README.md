@@ -1,4 +1,4 @@
-# 🔥 MH2 AI CCTV — Intelligent Fire Emergency System
+# 🔥 MH2 AI CCTV Intelligent Fire Emergency System
 
 Real-time **fire & smoke detection** with an **automatic Bangla voice call** to the homeowner.
 When a fire is confirmed, the system calls a configured contact and tells them, in Bangla, to leave the house immediately.
